@@ -2,18 +2,21 @@ package com.abhilash.error;
 
 import java.io.IOException;
 
+// Custom exception -> InvalidPriceException
 class InvalidPriceException extends RuntimeException {
     public InvalidPriceException(String message, Throwable cause) {
         super(message, cause);
     }
 }
 
+// Custom exception -> OrderRepositoryException
 class OrderRepositoryException extends RuntimeException {
     public OrderRepositoryException(String message, Throwable cause) {
         super(message, cause);
     }
 }
 
+// Custom exception -> OrderProcessingExceptoion
 class OrderProcessingException extends RuntimeException {
     public OrderProcessingException(String message, Throwable cause) {
         super(message, cause);
@@ -64,7 +67,7 @@ class OrderService0 {
 public class PipelineDemo {
     public static void main(String[] args) {
         try {
-            new OrderService0().processOrder("ORD-9001", "twelve");
+            new OrderService0().processOrder("ORD-9001", "42.50");
         } catch (OrderProcessingException e) {
             System.out.println("Top-level: " + e.getMessage());
 
