@@ -65,7 +65,7 @@ public class ChainDemo {
     	// We can write like this in a single line
     	
     	try {
-    		new OrderService().processOrder("ORD-9001");
+    		new OrderService0().processOrder("ORD-9001");
     	} catch(OrderProcessingException e) {
     		System.out.println("Can not process order");
     		
