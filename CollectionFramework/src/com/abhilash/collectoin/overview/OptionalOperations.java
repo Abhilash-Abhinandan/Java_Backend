@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
+// Optional Operations
 public class OptionalOperations {
     public static void main(String[] args) {
         List<String> source = new ArrayList<>(List.of("draft"));
