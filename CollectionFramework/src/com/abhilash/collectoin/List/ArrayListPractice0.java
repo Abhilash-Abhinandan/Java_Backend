@@ -17,3 +17,4 @@ public class ArrayListPractice0 {
 		System.out.println(tags.size());
 	}
 }
+
