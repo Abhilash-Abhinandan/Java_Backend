@@ -16,6 +16,7 @@ public class LinkedList0 {
 		ListIterator<String> it = queue.listIterator(1);
 		it.add("fraud-check");
 		System.out.println(queue);
-		
 	}
+	
+	// Time complexity
 }
