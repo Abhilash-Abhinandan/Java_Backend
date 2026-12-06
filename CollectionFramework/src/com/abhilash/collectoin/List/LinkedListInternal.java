@@ -63,4 +63,21 @@ public class LinkedListInternal<E>{
 		
 		size++;
 	}
+	
+	// linkBefore(); ->
+	private void linkBefore(E e, Node<E> succ) {
+		final Node<E> pred = succ.prev;
+		
+		final Node<E> newNode = new Node<E>(pred, e, succ);
+		
+		last = newNode;
+		
+		if(pred == null) {
+			first = newNode;
+		} else {
+			pred.next = newNode;
+		}
+		
+		size++;
+	}
 }
