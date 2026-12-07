@@ -6,14 +6,10 @@ public class LinkedListPractice3 {
     public static void main(String[] args) {
         LinkedList<Integer> circle = new LinkedList<>();
         LinkedList<Integer> eliminated = new LinkedList<>();
-
-        circle.addLast(1);
-        circle.addLast(2);
-        circle.addLast(3);
-        circle.addLast(4);
-        circle.addLast(5);
-        circle.addLast(6);
-        circle.addLast(7);
+        
+        for(int count = 1; count <= 7; count++) {
+        	circle.addLast(count);
+        }
 
         for (int round = 1; round <= 7; round++) {
             if (circle.isEmpty()) {
