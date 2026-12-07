@@ -80,4 +80,7 @@ public class LinkedListInternal<E>{
 		
 		size++;
 	}
+	
+	// unlink(x);
+	
 }
