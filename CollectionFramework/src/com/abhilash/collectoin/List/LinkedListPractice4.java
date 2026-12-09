@@ -8,6 +8,7 @@ public class LinkedListPractice4 {
     static LinkedList<String> pages = new LinkedList<>();
 
     public static void main(String[] args) {
+    	
         visit("Profile");
         visit("Cart");
         visit("Search");
