@@ -18,6 +18,7 @@ public class LinkedListPractice4 {
     }
 
     static void visit(String page) {
+    	
     	if(pages.remove(page)) {
     		System.out.println("Moved to front: " + page);
     	} else {
