@@ -3,6 +3,7 @@ package com.abhilash.collectoin.List;
 import java.util.LinkedList;
 
 public class LinkedListPractice4 {
+	
     static final int CAPACITY = 4;
     static LinkedList<String> pages = new LinkedList<>();
 
