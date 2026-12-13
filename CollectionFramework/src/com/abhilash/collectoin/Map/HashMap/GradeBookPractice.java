@@ -10,10 +10,10 @@ public class GradeBookPractice {
         grades.put("Alice",   85);
         grades.put("Bob",     45);
         grades.put("Charlie", 72);
-        grades.put("Diana",   0);
+        grades.put("Diana",   0); 
         grades.put("Eve",     58);
         grades.put("Frank",   0);
-        grades.put("Grace",   90);
+        grades.put("Grace",   100);
 
         System.out.println("Original: " + grades);
 
@@ -31,12 +31,20 @@ public class GradeBookPractice {
         // TODO: use entry.setValue(...)
         // EXPECTED (conceptually):
         //   Alice=90, Bob=50, Charlie=77, Diana=5, Eve=63, Frank=5, Grace=95
+        for(Map.Entry<String, Integer> entry : grades.entrySet()) {
+        	entry.setValue(entry.getValue() + 5);
+        }
         System.out.println("\nAfter +5 bonus: " + grades);
 
         // ---- Task 3: cap every score at 100 (no one exceeds 100) ----
         // TODO: use entry.setValue(...) only when needed
         // EXPECTED: same as above (nobody hit 100 after +5 here — but write it anyway)
-
+        for(Map.Entry<String, Integer> entry : grades.entrySet()) {
+        	if(entry.getValue() > 100) {
+        		entry.setValue(100);
+        	}
+        }
+        System.out.println("\nAfter cap: " + grades);
         // ---- Task 4: remove all students with score 0 ----
         // TODO: use the EXPLICIT Iterator and it.remove()
         // DO NOT use grades.remove(...) inside a for-each — you'll get CME
