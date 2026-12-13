@@ -81,7 +81,7 @@ public class GradeBookPractice {
         // Uncomment ONLY when you're ready to see the failure.
         // for (Map.Entry<String, Integer> e : grades.entrySet()) {
         //     if (e.getValue() < 80) {
-        //         grades.remove(e.getKey());   // 💥 ConcurrentModificationException
+        //         grades.remove(e.getKey());   //  ConcurrentModificationException
         //     }
         // }
 
