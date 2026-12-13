@@ -49,6 +49,14 @@ public class GradeBookPractice {
         // TODO: use the EXPLICIT Iterator and it.remove()
         // DO NOT use grades.remove(...) inside a for-each — you'll get CME
         // EXPECTED: {Alice=90, Bob=50, Charlie=77, Eve=63, Grace=95}
+        Iterator<Map.Entry<String, Integer>> it1 = grades.entrySet().iterator();
+        while(it1.hasNext()) {
+        	Map.Entry<String, Integer> entry = it1.next();
+        	
+        	if(entry.getValue() == 0) {
+        		it1.remove();
+        	}
+        }
         System.out.println("\nAfter removing zeros: " + grades);
 
         // ---- Task 5: inside ONE loop, do both:
@@ -56,6 +64,17 @@ public class GradeBookPractice {
         //   - bump anyone with score in [55, 60] up to 60 (curved pass)
         // TODO: use Iterator + it.remove() + entry.setValue()
         // EXPECTED: {Alice=90, Charlie=77, Eve=60, Grace=95}
+        Iterator<Map.Entry<String, Integer>> it2 = grades.entrySet().iterator();
+        while(it2.hasNext()) {
+        	Map.Entry<String, Integer> entry = it2.next();
+        	
+        	int score = entry.getValue();
+        	if(score < 55) {
+        		it2.remove();
+        	} else if(score >= 55 && score < 60) {
+        		entry.setValue(60);
+        	}
+        }
         System.out.println("\nAfter fail-removal + curve: " + grades);
 
         // ---- Task 6 (TRAP): try this and observe the exception ----
