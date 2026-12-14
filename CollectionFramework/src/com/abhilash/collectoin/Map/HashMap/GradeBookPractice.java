@@ -78,21 +78,10 @@ public class GradeBookPractice {
         System.out.println("\nAfter fail-removal + curve: " + grades);
 
         // ---- Task 6 (TRAP): try this and observe the exception ----
-        // Uncomment ONLY when you're ready to see the failure.
-        // for (Map.Entry<String, Integer> e : grades.entrySet()) {
-        //     if (e.getValue() < 80) {
-        //         grades.remove(e.getKey());   //  ConcurrentModificationException
-        //     }
-        // }
-
-        // ---- Task 7 (BONUS): sort the surviving students by score, highest first ----
-        // TODO: stream over entrySet(), sort with Map.Entry.comparingByValue(reverseOrder())
-        // EXPECTED:
-        //   Grace=95
-        //   Alice=90
-        //   Charlie=77
-        //   Eve=60
-        System.out.println("\nRanking:");
-        // your code here
+         for (Map.Entry<String, Integer> e : grades.entrySet()) {
+             if (e.getValue() < 80) {
+                 grades.remove(e.getKey());   // ConcurrentModificationException
+             }
+         }
     }
 }
