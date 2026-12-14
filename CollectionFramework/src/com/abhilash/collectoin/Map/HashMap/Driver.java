@@ -10,6 +10,7 @@ class Employee1 implements Comparable<Employee1> {
 		this.empId = id;
 	}
 	
+	// Overriding the compareTo();
 	@Override
 	public int compareTo(Employee1 e) {
 		return this.empId.compareTo(e.empId);
