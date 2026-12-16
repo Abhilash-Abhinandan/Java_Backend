@@ -60,9 +60,7 @@ public class GradeBookPractice {
         System.out.println("\nAfter removing zeros: " + grades);
 
         // ---- Task 5: inside ONE loop, do both:
-        //   - remove anyone whose score < 55  (fail)
-        //   - bump anyone with score in [55, 60] up to 60 (curved pass)
-        // TODO: use Iterator + it.remove() + entry.setValue()
+
         // EXPECTED: {Alice=90, Charlie=77, Eve=60, Grace=95}
         Iterator<Map.Entry<String, Integer>> it2 = grades.entrySet().iterator();
         while(it2.hasNext()) {
