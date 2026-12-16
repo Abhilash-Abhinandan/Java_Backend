@@ -42,8 +42,7 @@ public class GradeBookPractice {
         System.out.println("\nAfter cap: " + grades);
         // ---- Task 4: remove all students with score 0 ----
         // TODO: use the EXPLICIT Iterator and it.remove()
-        // DO NOT use grades.remove(...) inside a for-each — you'll get CME
-        // EXPECTED: {Alice=90, Bob=50, Charlie=77, Eve=63, Grace=95}
+        
         Iterator<Map.Entry<String, Integer>> it1 = grades.entrySet().iterator();
         while(it1.hasNext()) {
         	Map.Entry<String, Integer> entry = it1.next();
