@@ -19,10 +19,6 @@ public class GradeBookPractice {
 
         // ---- Task 1: print every entry as "name -> score" ----
         // TODO: use entrySet() and a for-each loop
-        // EXPECTED:
-        //   Alice -> 85
-        //   Bob -> 45
-        //   ... (order may vary in HashMap)
         for(Map.Entry<String, Integer> entry : grades.entrySet()) {
         	System.out.println("  " + entry.getKey() + " -> " + entry.getValue());
         }
