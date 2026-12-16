@@ -25,8 +25,7 @@ public class GradeBookPractice {
 
         // ---- Task 2: give every student +5 bonus points ----
         // TODO: use entry.setValue(...)
-        // EXPECTED (conceptually):
-        //   Alice=90, Bob=50, Charlie=77, Diana=5, Eve=63, Frank=5, Grace=95
+        
         for(Map.Entry<String, Integer> entry : grades.entrySet()) {
         	entry.setValue(entry.getValue() + 5);
         }
