@@ -32,8 +32,6 @@ public class GradeBookPractice {
         System.out.println("\nAfter +5 bonus: " + grades);
 
         // ---- Task 3: cap every score at 100 (no one exceeds 100) ----
-        // TODO: use entry.setValue(...) only when needed
-        // EXPECTED: same as above (nobody hit 100 after +5 here — but write it anyway)
         for(Map.Entry<String, Integer> entry : grades.entrySet()) {
         	if(entry.getValue() > 100) {
         		entry.setValue(100);
