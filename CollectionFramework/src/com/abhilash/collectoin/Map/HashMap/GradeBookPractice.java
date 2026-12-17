@@ -24,8 +24,7 @@ public class GradeBookPractice {
         }
 
         // ---- Task 2: give every student +5 bonus points ----
-        // TODO: use entry.setValue(...)
-        
+     
         for(Map.Entry<String, Integer> entry : grades.entrySet()) {
         	entry.setValue(entry.getValue() + 5);
         }
@@ -50,8 +49,6 @@ public class GradeBookPractice {
         System.out.println("\nAfter removing zeros: " + grades);
 
         // ---- Task 5: inside ONE loop, do both:
-
-        // EXPECTED: {Alice=90, Charlie=77, Eve=60, Grace=95}
         Iterator<Map.Entry<String, Integer>> it2 = grades.entrySet().iterator();
         while(it2.hasNext()) {
         	Map.Entry<String, Integer> entry = it2.next();
