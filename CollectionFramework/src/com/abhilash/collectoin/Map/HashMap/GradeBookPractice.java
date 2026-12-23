@@ -36,6 +36,7 @@ public class GradeBookPractice {
         		entry.setValue(100);
         	}
         }
+        
         System.out.println("\nAfter cap: " + grades);
         // ---- Task 4: remove all students with score 0 ----
         Iterator<Map.Entry<String, Integer>> it1 = grades.entrySet().iterator();
