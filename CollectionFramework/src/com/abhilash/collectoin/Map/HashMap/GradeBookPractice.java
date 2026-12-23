@@ -63,6 +63,7 @@ public class GradeBookPractice {
         		entry.setValue(60);
         	}
         }
+        
         System.out.println("\nAfter fail-removal + curve: " + grades);
 
         // ---- Task 6 (TRAP): try this and observe the exception ----
