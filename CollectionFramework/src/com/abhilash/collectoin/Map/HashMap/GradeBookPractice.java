@@ -27,6 +27,7 @@ public class GradeBookPractice {
         for(Map.Entry<String, Integer> entry : grades.entrySet()) {
         	entry.setValue(entry.getValue() + 5);
         }
+        
         System.out.println("\nAfter +5 bonus: " + grades);
 
         // ---- Task 3: cap every score at 100 (no one exceeds 100) ----
