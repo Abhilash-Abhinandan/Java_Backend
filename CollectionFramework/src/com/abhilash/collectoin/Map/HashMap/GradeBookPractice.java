@@ -48,6 +48,7 @@ public class GradeBookPractice {
         		it1.remove();
         	}
         }
+        
         System.out.println("\nAfter removing zeros: " + grades);
 
         // ---- Task 5: inside ONE loop, do both:
